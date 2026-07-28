@@ -11,7 +11,7 @@ whatever keeps my brain occupied at 2am ☁\
 you can reach me here:
 
 - 🐾 x → [@seggyconfig](https://x.com/seggyconfig)
-- 💬 discord → [@seggyslothnugget](https://discord.com/users/1389657764481077401)  
+- 💬 discord → [@seggy.011](https://discord.com/users/1389657764481077401)  
 - 💌 email → [seggycodes@proton.me](mailto:seggycodes@proton.me) 
 
 `[ signal unstable... ]`  `( ˘ω˘ ) ♡`
