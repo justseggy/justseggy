@@ -10,7 +10,7 @@ no niche, no plan — just systems, configs, and\
 whatever keeps my brain occupied at 2am ☁\
 you can reach me here:
 
-- 💬 discord → [@seggy.011](https://discord.com/users/1389657764481077401)  
+- 💬 discord → [@segg2k](https://discord.com/users/1389657764481077401)  
 - 💌 email → [seggycodes@proton.me](mailto:seggycodes@proton.me) 
 
 `[ signal unstable... ]` 
